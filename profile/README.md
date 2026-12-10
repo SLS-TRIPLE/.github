@@ -2,7 +2,18 @@
   <img src="img/logo_sls_triple_x4.png" alt="SLS TRIPLE" width="332">
 </p>
 
-<h3 align="center">Estúdio independente de jogos em pixel art. Neon, cassino e muita aposta.</h3>
+<h3 align="center">Estúdio indie de uma pessoa só, se divertindo e criando jogos.<br>Pixel art, neon e muita aposta.</h3>
+
+<p align="center">
+  <a href="https://sls-triple.github.io/"><img src="https://img.shields.io/badge/Site_do_est%C3%BAdio-sls--triple.github.io-D6228F?style=for-the-badge" alt="Site do estúdio"></a>
+  <a href="https://sls-triple.github.io/WALLSTREET-ROGUES/"><img src="https://img.shields.io/badge/Jogar-WALLSTREET_ROGUES-19D3FF?style=for-the-badge&labelColor=24113D" alt="Jogar WALLSTREET ROGUES"></a>
+</p>
+
+---
+
+## 🎲 Sobre o estúdio
+
+A SLS TRIPLE é um estúdio independente de **uma pessoa só**: [Luiz Barbosa](https://github.com/Barbosa-Luiz), estudante de Economia em Brasília. Começou em 2026, com o lançamento de **WALLSTREET ROGUES**. Código, arte, música e efeitos sonoros são feitos aqui, sem pressa e por diversão. Os temas se repetem por gosto: dinheiro, risco e a vontade de apostar só mais uma vez.
 
 ---
 
@@ -27,7 +38,7 @@ Roguelike de ação top-down passado dentro de um cassino. Lisquim, apostador fa
   <img src="img/mesa.png" alt="A Mesa do Lisquim, a base do jogador" width="720">
 </p>
 
-Toda a arte, a música (electro swing) e os efeitos sonoros são **feitos por nós**, gerados por código, numa paleta própria de 32 cores neon.
+Toda a arte, a música (electro swing) e os efeitos sonoros são **feitos no estúdio**, gerados por código, numa paleta própria de 32 cores neon.
 
 **Feito com:** Godot 4 · GDScript
 
@@ -53,3 +64,23 @@ Desenvolvido de 30 de maio a 9 de outubro de 2026.
 **Feito com:** JavaScript · HTML/CSS · Supabase
 
 **[▶️ Jogar no navegador](https://sls-triple.github.io/WALLSTREET-ROGUES/)** · **[Repositório](https://github.com/SLS-TRIPLE/WALLSTREET-ROGUES)**
+
+---
+
+## 📡 Como acompanhar
+
+- **Site do estúdio:** [sls-triple.github.io](https://sls-triple.github.io/)
+- **Aqui no GitHub:** clique em **Follow** nesta página para ver os próximos lançamentos, e dê uma ⭐ no [WALLSTREET ROGUES](https://github.com/SLS-TRIPLE/WALLSTREET-ROGUES).
+- **Quem faz:** [Luiz Barbosa](https://github.com/Barbosa-Luiz) · [LinkedIn](https://www.linkedin.com/in/luiz-eduardo-muniz-barbosa)
+
+---
+
+<details>
+<summary><b>🇬🇧 English</b></summary>
+
+**SLS TRIPLE** is a one-person indie studio, having fun and making games: pixel art, neon and a lot of gambling. It started in 2026 with the release of WALLSTREET ROGUES. Code, art, music and sound are all made in-house by [Luiz Barbosa](https://github.com/Barbosa-Luiz).
+
+- **DAM DAM DAM SLAYER: All-In** (in development): top-down action roguelike set inside a neon casino, where items, upgrades, health and even resurrection are all bets. Dash, combos, glory-kill style executions that spin a mini slot machine, an Isaac-style map of about 100 rooms and 9 bosses. Made in Godot 4. The repository is still private and will open with the first playable beta.
+- **WALLSTREET ROGUES ✞ Mercado das Almas** (released): you died, but your debt didn't. A pixel art trading roguelike with local and online multiplayer, a global leaderboard and 4 languages. **[Play in the browser](https://sls-triple.github.io/WALLSTREET-ROGUES/)**.
+
+</details>
