@@ -32,3 +32,24 @@ Toda a arte, a música (electro swing) e os efeitos sonoros são **feitos por n�
 **Feito com:** Godot 4 · GDScript
 
 > O repositório do jogo ainda é privado. Ele será aberto quando sair a primeira beta jogável.
+
+---
+
+## 💀 Lançado: WALLSTREET ROGUES ✞ Mercado das Almas
+
+<p align="center">
+  <img src="img/wallstreet_rogues.jpg" alt="WALLSTREET ROGUES: o escritório abandonado do Purgatório Financeiro" width="720">
+</p>
+
+**Você morreu. Sua dívida não.** Roguelike de trading em pixel art. Você acorda no Purgatório Financeiro com uma dívida impagável e só um jeito de sair: operar o mercado das almas e sobreviver 10 ciclos.
+
+- **Mercado vivo:** preços simulados em tempo real, notícias no ticker e eventos que viram o jogo.
+- **Entidades instáveis:** dezenas de ativos com personalidade e riscos próprios, e a **Yumi** acompanhando cada decisão.
+- **Intel, Títulos, Súplica e Sindicato:** formas de ganhar vantagem, ou de se afundar mais rápido.
+- **Multiplayer local e online**, **ranking global** e **4 idiomas** (Português, English, Español e 中文).
+
+Desenvolvido de 30 de maio a 9 de outubro de 2026.
+
+**Feito com:** JavaScript · HTML/CSS · Supabase
+
+**[▶️ Jogar no navegador](https://sls-triple.github.io/WALLSTREET-ROGUES/)** · **[Repositório](https://github.com/SLS-TRIPLE/WALLSTREET-ROGUES)**
